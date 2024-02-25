@@ -8,7 +8,7 @@ SSH port forwarding ..
 
 # Let me help you
 
-**https://barbiecue.github.io/ssh-wtf-web/**
+**https://barbiecue.github.io/ssh-wtf/**
 
 This page will help you to perform SSH port forwarding correctly in your specific case.
 It shows some common scenarios. You select your scenario and enter your computer names and ports.
